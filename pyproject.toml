@@ -1,0 +1,37 @@
+[project]
+name = "motocheck"
+version = "1.0.0"
+description = "Motorcycle Pre-Ride Inspection and Fault Checklist - mobile app with an AI Mechanic (Python + Flet + Gemini)"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Muhammad Bin Dawar" }
+]
+dependencies = [
+    "flet>=1.1.4",
+    "certifi",
+]
+
+[dependency-groups]
+dev = [
+    "flet-cli>=1.1.4",
+    "flet-desktop>=1.1.4",
+    "flet-web>=1.1.4",
+    "pytest",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.flet]
+org = "com.muhammadbindawar"
+product = "MotoCheck"
+company = "Muhammad Bin Dawar"
+copyright = "Copyright (C) 2026 Muhammad Bin Dawar"
+
+[tool.flet.app]
+path = "src"
+
+[tool.flet.android.permission]
+"android.permission.INTERNET" = true
